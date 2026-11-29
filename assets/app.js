@@ -897,8 +897,8 @@ function route() {
     const prev = idx > 0 ? PAGES[idx - 1] : ["home", "처음으로"], next = PAGES[idx + 1];
     const a1 = document.createElement("a"); a1.href = "#" + prev[0]; a1.textContent = "← " + prev[1]; pg.append(a1);
     if (next) { const a2 = document.createElement("a"); a2.className = "next"; a2.href = "#" + next[0]; a2.textContent = next[1] + " →"; pg.append(a2); }
-    document.title = PAGES[idx][1] + " · 응석쌤 수학영재수업";
-  } else document.title = "도형이 예술이 되는 시간 · 응석쌤 수학영재수업";
+    document.title = PAGES[idx][1] + " · 응석쌤";
+  } else document.title = "도형이 예술이 되는 시간 · 응석쌤";
   window.scrollTo(0, 0);
   if (id === "mug") renderMug();
   if (id === "style") applyMyBlockToStyle(false);
